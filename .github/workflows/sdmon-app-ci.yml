@@ -2,7 +2,7 @@ name: SDMON app checks
 
 on:
   push:
-    branches: ["feature/sdmon-app"]
+    branches: ["feature/sdmon-app", "rebuild/staging"]
     paths:
       - "apps/**"
       - ".github/workflows/sdmon-app-ci.yml"
