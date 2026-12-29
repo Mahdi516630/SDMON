@@ -105,3 +105,26 @@ button { font: inherit; cursor: pointer; }
 .dev-tag.db-checking i{background:#d29a2e}
 
 .neon-status-nav{display:flex;align-items:center;gap:10px;margin-top:auto;padding:12px 10px;border:1px solid #2b405a;border-radius:10px;color:#c1cbd8}.neon-status-nav>i{width:8px;height:8px;flex:0 0 auto;border-radius:50%;background:#d29a2e}.neon-status-nav strong,.neon-status-nav small{display:block}.neon-status-nav strong{font-size:10px}.neon-status-nav small{margin-top:3px;color:#91a1b7;font-size:9px}.neon-status-nav.is-connected>i{background:#35c28d;box-shadow:0 0 0 3px #35c28d22}.neon-status-nav.is-disconnected>i{background:#ed6b6b}.sidebar-bottom{margin-top:12px}
+
+
+/* UICapsule 3D service carousel — SDMON brand treatment */
+.service-showcase-panel{margin:18px 0;border:1px solid #203b5c;border-radius:18px;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,#102b4a 0%,#09182c 58%,#071426 100%);color:#e8f0fb}
+.service-showcase-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;padding:24px 26px 6px}
+.service-showcase-eyebrow{margin:0 0 8px;color:#62d29b;font-size:9px;font-weight:800;letter-spacing:.16em}
+.service-showcase-heading h2{margin:0;color:#fff;font-size:21px;letter-spacing:-.04em}
+.service-showcase-heading p{max-width:650px;margin:7px 0 0;color:#9fb4cf;font-size:11px;line-height:1.7}
+.service-showcase-count{flex:0 0 auto;padding:7px 10px;border:1px solid #315276;border-radius:30px;color:#83d9b3;font-size:9px;font-weight:800;letter-spacing:.1em}
+.service-carousel-stage{position:relative;min-height:365px;padding:0 8px}
+.service-carousel-canvas{height:365px!important;width:100%;touch-action:pan-y}
+.service-carousel-hint{position:absolute;bottom:10px;left:0;right:0;margin:0;text-align:center;color:#6f8cac;font-size:8px;font-weight:800;letter-spacing:.18em;pointer-events:none}
+.service-carousel-loading{display:grid;place-items:center;min-height:320px;color:#9fb4cf;font-size:12px}
+.service-showcase-fallback{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:18px 22px}
+.service-showcase-card{min-height:142px;padding:16px;border:1px solid #25405e;border-radius:12px;background:linear-gradient(145deg,#102b49,#0b1d34)}
+.service-showcase-card-index{color:#63d29d;font-size:9px;font-weight:800;letter-spacing:.14em}
+.service-showcase-card h3{margin:12px 0 6px;color:#f2f6fc;font-size:12px}
+.service-showcase-card p{min-height:32px;margin:0;color:#9fb4cf;font-size:10px;line-height:1.55}
+.service-showcase-card strong{display:block;margin-top:10px;color:#62d29b;font-size:11px}
+.service-showcase-footer{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px 24px;border-top:1px solid #1d3551;color:#7f96b2;font-size:9px;line-height:1.6}
+.service-showcase-footer button{flex:0 0 auto;padding:9px 12px;border:1px solid #2b6e86;border-radius:8px;color:#d9f4ed;background:#123a50;font-size:10px;font-weight:700}
+.service-showcase-footer button:hover{background:#18506a}
+@media(max-width:700px){.service-showcase-heading{padding:19px 17px 4px}.service-showcase-heading h2{font-size:18px}.service-showcase-count{display:none}.service-carousel-stage{min-height:300px}.service-carousel-canvas{height:300px!important}.service-showcase-fallback{grid-template-columns:repeat(2,minmax(0,1fr));padding:14px}.service-showcase-footer{align-items:flex-start;flex-direction:column;padding:14px 17px}.service-showcase-footer button{width:100%}}
