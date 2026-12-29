@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { ImageCarousel, ImageCarouselCanvas } from '../../../../uicapsule/carousel-3d/carousel-3d.tsx';
+import { ImageCarousel, ImageCarouselCanvas } from '../../uicapsule/carousel-3d/carousel-3d.tsx';
 
 const FALLBACK_SERVICES = [
   { name: 'Site web vitrine', subtitle: 'Business / Présentation', priceLabel: '115 000 FDJ', description: 'Présence web responsive, design moderne et SEO de base.', color: '#1769E0' },
