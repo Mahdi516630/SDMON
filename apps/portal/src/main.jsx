@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { api, apiBase, authClient } from './api.js';
 import './styles.css';
+import ServiceCarousel from './components/ServiceCarousel.jsx';
 
 const navigation = [
   { id: 'overview', label: 'Vue générale', roles: ['admin', 'employee', 'client'] },
@@ -236,6 +237,7 @@ function App() {
           <article><span>Demandes ouvertes</span><strong>{summary?.openRequests ?? '—'}</strong><small>À traiter</small></article>
           <article><span>Factures émises</span><strong>{summary?.issuedInvoices ?? '—'}</strong><small>Hors brouillons</small></article>
         </section>}
+        <ServiceCarousel services={services} onBrowseServices={() => setActive('services')} />
         <section className="panel"><div className="panel-heading"><div><h3>Accès rapides</h3><p>Modules autorisés pour votre rôle : {profile.role}</p></div></div><div className="quick-links">{visibleNavigation.filter((item) => item.id !== 'overview').map((item) => <button key={item.id} onClick={() => setActive(item.id)}><strong>{item.label}</strong><b>›</b></button>)}</div></section>
       </> : <section className="panel">
         <div className="panel-heading"><div><h3>{resource?.title}</h3><p>Données chargées depuis la base SDMON</p></div><button className="secondary-button" onClick={loadModule}>Actualiser</button></div>
