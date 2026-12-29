@@ -1,4 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss" theme, utilities;
+@source "../../../uicapsule/carousel-3d";
 
 :root { font-family: 'Manrope', sans-serif; color: #17263c; background: #f4f7fb; font-synthesis: none; text-rendering: optimizeLegibility; }
 * { box-sizing: border-box; }
